@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">🖥️ PC Builder</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#how">Как работает</a></li>
+                <li><a href="#config">Конфигуратор</a></li>
+                <li><a href="#quiz">Тест</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+            </ul>
+            <button id="theme-toggle">🌙</button>
+            <button id="burger">☰</button>
+        </nav>
+    </div>
+</header>
+
+<section id="hero">
+    <h1>Собери свой ПК</h1>
+    <p>Интерактивный конфигуратор компьютера</p>
+    <button onclick="scrollToSection('config')">Начать</button>
+</section>
+
+<section id="how" class="section">
+    <h2>Как работает компьютер</h2>
+    <div class="cpu"></div>
+    <p>CPU обрабатывает данные, GPU отвечает за графику, RAM хранит временные данные.</p>
+</section>
+
+<section id="config" class="section">
+    <h2>Конфигуратор ПК</h2>
+
+    <select id="cpu">
+        <option value="15000">Intel i5</option>
+        <option value="25000">Intel i7</option>
+    </select>
+
+    <select id="gpu">
+        <option value="20000">RTX 3050</option>
+        <option value="40000">RTX 4060</option>
+    </select>
+
+    <select id="ram">
+        <option value="8000">16GB</option>
+        <option value="16000">32GB</option>
+    </select>
+
+    <button onclick="calculate()">Рассчитать</button>
+
+    <div id="result"></div>
+</section>
+
+<section id="quiz" class="section">
+    <h2>Тест по ПК</h2>
+    <div id="question"></div>
+    <div id="answers"></div>
+    <div id="score"></div>
+</section>
+
+<section id="gallery" class="section">
+    <h2>Галерея</h2>
+    <div class="gallery">
+        <img src="image/132.jpg" onclick="openModal(this.src)">
+        <img src="image/231.png" onclick="openModal(this.src)">
+    </div>
+</section>
+
+<div id="modal" onclick="closeModal()">
+    <img id="modal-img">
+</div>
+
+<footer>
+    <p>© 2026 Проект по информатике</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
